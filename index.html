@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Daft Punk Tribute</title>
+    <style>
+        .form-container {
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #1a1a1a;
+            border-radius: 15px;
+            font-family: Arial, sans-serif;
+            color: #ffffff;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 2px solid #333333;
+            border-radius: 8px;
+            background-color: #2b2b2b;
+            color: #ffffff;
+            box-sizing: border-box; 
+            display: block;
+        }
+
+   
+        input[type="text"],
+        input[type="email"],
+        select {
+            height: 45px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: none; 
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #ff003c; 
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            height: 50px;
+            background-color: #ff003c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #c4002f;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            color: #aaaaaa;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Maksimka Trybala: Message Box</h2>
+    <form action="#">
+        <label for="name">Imię / Nick fana:</label>
+        <input type="text" id="name" name="name" placeholder="np. Guy-Manuel">
+
+        <label for="email">Twój E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="robot@rock.com">
+
+        <label for="subject">Temat wiadomości:</label>
+        <select id="subject" name="subject">
+            <option value="music">Pytanie o dyskografię</option>
+            <option value="merch">Kolekcja kasków</option>
+            <option value="other">Inne (Around the World)</option>
+        </select>
+
+        <label for="message">Twoja wiadomość:</label>
+        <textarea id="message" name="message" placeholder="One more time..."></textarea>
+
+        <input type="submit" value="WYŚLIJ W KOSMOS">
+    </form>
+</div>
+
+</body>
+</html>
